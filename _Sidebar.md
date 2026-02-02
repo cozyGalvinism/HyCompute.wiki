@@ -1,7 +1,6 @@
 - [[Home]]
-- [[Lua API]]
+- Lua API
   - [[Filesystem API]]
-  - [[Lua API]]
   - [[OS API]]
   - [[Shell API]]
   - [[Term API]]
